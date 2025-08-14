@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>MAPA-ACSCATUANA</title>
+</head>
+<header>
+    <h1>Descubra quem é o agente da sua área !</h1>
+    <p>Bem-vindo ao MAPA-ACSCATUAN:</p>
+    <hr style="border: 1px solid #008cff;">
+</header>
+<body>
+    <h2>Selecione seu bloco com base no mapa abaixo:</h2>
+    <img src="assets/image/catuana_pages-to-jpg-0001.jpg" alt="" id="mapa" style="width: 100%; max-width: 600px; height: auto;">
+    <p>Para descobrir quem é o agente da sua área, selecione o bloco correspondente ao seu local no mapa.</p>
+
+    <h3>Selecione seu bloco:</h3>
+        <select id="bloco-select" name="bloco">
+            <option value="nenhum">Nenhum</option>
+            <option value="bloco1">Bloco 1</option>
+            <option value="bloco2">Bloco 2</option>
+            <option value="bloco3">Bloco 3</option>
+            <option value="bloco4">Bloco 4</option>
+            <option value="bloco5">Bloco 5</option>
+        </select>
+
+    <p>Após selecionar o bloco, você será direcionado para a página do agente responsável por essa área.</p>
+
+        <script>
+            document.getElementById('bloco-select').addEventListener('change', function() {
+    if (this.value === 'bloco1') {
+        window.location.href = 'felipe.html';
+    }
+  });
+         </script>
+
+           <script>
+            document.getElementById('bloco-select').addEventListener('change', function() {
+    if (this.value === 'bloco2') {
+        window.location.href = 'zeari.html';
+    }
+  });
+         </script>
+
+           <script>
+            document.getElementById('bloco-select').addEventListener('change', function() {
+    if (this.value === 'bloco3') {
+        window.location.href = 'cristina.html';
+    }
+  });
+         </script>
+
+           <script>
+            document.getElementById('bloco-select').addEventListener('change', function() {
+    if (this.value === 'bloco4') {
+        window.location.href = 'lauda.html';
+    }
+  });
+         </script>
+
+           <script>
+            document.getElementById('bloco-select').addEventListener('change', function() {
+    if (this.value === 'bloco5') {
+        window.location.href = 'paula.html';
+    }
+  });
+         </script>
+
+
+
+    <hr style="border: 1px solid #008cff;">
+    <footer>
+        <p>&copy; 2025 QRCODE-ACSCATUANA. Todos os direitos reservados.</p>
+    </footer>
+    
+</body>
+</html>
